@@ -1,5 +1,53 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "",
-  "maps": []
+  "updatedAt": "2026-12-30T10:31:22Z",
+  "maps": [
+    {
+      "id": "Japanese_Campaign1_3p_rot_3",
+      "displayName": "热带三岛争霸 (3人精修)",
+      "theme": "tropical",
+      "maxPlayers": 3,
+      "gridSize": [
+        96,
+        96
+      ],
+      "mapHash": "4012f00ea2f4",
+      "totalBytes": 151256,
+      "minimapPath": "maps/Japanese_Campaign1_3p_rot_3/Japanese_Campaign1_3p_rot_3_minimap.png",
+      "status": "active",
+      "files": [
+        {
+          "path": "maps/Japanese_Campaign1_3p_rot_3/Japanese_Campaign1_3p_rot_3_blueprint.json",
+          "name": "Japanese_Campaign1_3p_rot_3_blueprint.json",
+          "sizeBytes": 32867,
+          "sha256": "e1077cbede5a220db7886bc37137646d10e47547bd6fa741e942187dbc78423e"
+        },
+        {
+          "path": "maps/Japanese_Campaign1_3p_rot_3/Japanese_Campaign1_3p_rot_3_collision_map.tga",
+          "name": "Japanese_Campaign1_3p_rot_3_collision_map.tga",
+          "sizeBytes": 10002,
+          "sha256": "0ef665050159cd6a4fe5716229b613982bcb80fe64bfbc0e267e4e9abb2748b7"
+        },
+        {
+          "path": "maps/Japanese_Campaign1_3p_rot_3/Japanese_Campaign1_3p_rot_3_light_and_height_map.tga",
+          "name": "Japanese_Campaign1_3p_rot_3_light_and_height_map.tga",
+          "sizeBytes": 36882,
+          "sha256": "663e14a0720ce14af4a96b5fab56e79363042aeeca1a82d46c58c1d6839512c3"
+        },
+        {
+          "path": "maps/Japanese_Campaign1_3p_rot_3/Japanese_Campaign1_3p_rot_3_minimap.png",
+          "name": "Japanese_Campaign1_3p_rot_3_minimap.png",
+          "sizeBytes": 11714,
+          "sha256": "e85e680c8868081a2778c4dd4b6807a0a80bbb3c45736dba32474175684cd5b9"
+        },
+        {
+          "path": "maps/Japanese_Campaign1_3p_rot_3/Japanese_Campaign1_3p_rot_3_tilemap.xTiledMap",
+          "name": "Japanese_Campaign1_3p_rot_3_tilemap.xTiledMap",
+          "sizeBytes": 59791,
+          "sha256": "9b8b7dac05e23d34744ca4549b19a58367743bc646ed0d5eb9b89eb65e11c186"
+        }
+      ],
+      "minGameVersion": "0.98-24"
+    }
+  ]
 }
